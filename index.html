@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Hệ Mặt Trời 3D - Mô phỏng</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <div class="hint-banner">
+    Chạm hoặc click vào hành tinh để xem thông tin • Kéo để xoay • Cuộn để thu phóng
+  </div>
+
+  <aside id="planet-card" class="planet-card hidden" aria-live="polite">
+    <div class="card-header">
+      <div>
+        <h2 id="planet-name">Trái Đất</h2>
+        <span id="planet-en-name" class="planet-subtitle">Earth</span>
+      </div>
+      <button id="close-card-btn" class="close-btn" title="Đóng thẻ thông tin" aria-label="Đóng">×</button>
+    </div>
+
+    <div class="card-body">
+      <div class="info-row">
+        <span class="info-label">Khoảng cách tới Mặt Trời</span>
+        <span id="planet-distance" class="info-value">—</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Chu kỳ tự quay</span>
+        <span id="planet-rotation" class="info-value">—</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Số vệ tinh tự nhiên</span>
+        <span id="planet-moons" class="info-value">—</span>
+      </div>
+      <p id="planet-summary" class="planet-summary">—</p>
+    </div>
+  </aside>
+
+  <div class="speed-controls" role="group" aria-label="Tốc độ mô phỏng">
+    <span class="speed-label">Tốc độ:</span>
+    <button class="speed-btn" data-speed="0">Tạm dừng (0x)</button>
+    <button class="speed-btn" data-speed="0.5">0.5x</button>
+    <button class="speed-btn active" data-speed="1">1x</button>
+    <button class="speed-btn" data-speed="5">5x</button>
+    <button class="speed-btn" data-speed="20">20x</button>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>

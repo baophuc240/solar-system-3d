@@ -34,12 +34,12 @@ const textureLoader = new THREE.TextureLoader();
 
 function loadSkybox() {
   const paths = [
-    "../img/skybox/space_ft.png",
-    "../img/skybox/space_bk.png",
-    "../img/skybox/space_up.png",
-    "../img/skybox/space_dn.png",
-    "../img/skybox/space_rt.png",
-    "../img/skybox/space_lf.png"
+    "./img/skybox/space_ft.png",
+    "./img/skybox/space_bk.png",
+    "./img/skybox/space_up.png",
+    "./img/skybox/space_dn.png",
+    "./img/skybox/space_rt.png",
+    "./img/skybox/space_lf.png"
   ];
   const materials = paths.map((path) => {
     const tex = textureLoader.load(path);
@@ -62,15 +62,15 @@ scene.add(ambientLight);
 // 3. CẤU HÌNH VÀ TẠO MẶT TRỜI + 8 HÀNH TINH
 // ==========================================
 const PLANET_CONFIGS = [
-  { id: "sun",     radius: 20,  orbitRadius: 0,   orbitSpeed: 0,     rotSpeed: 0.15, texture: "../img/sun_hd.jpg", isSun: true },
-  { id: "mercury", radius: 2.5, orbitRadius: 36,  orbitSpeed: 1.6,   rotSpeed: 0.25, texture: "../img/mercury_hd.jpg" },
-  { id: "venus",   radius: 4.2, orbitRadius: 50,  orbitSpeed: 1.2,   rotSpeed: -0.15, texture: "../img/venus_hd.jpg" },
-  { id: "earth",   radius: 4.6, orbitRadius: 68,  orbitSpeed: 1.0,   rotSpeed: 0.8,  texture: "../img/earth_hd.jpg" },
-  { id: "mars",    radius: 3.4, orbitRadius: 86,  orbitSpeed: 0.8,   rotSpeed: 0.75, texture: "../img/mars_hd.jpg" },
-  { id: "jupiter", radius: 10,  orbitRadius: 118, orbitSpeed: 0.45,  rotSpeed: 1.5,  texture: "../img/jupiter_hd.jpg" },
-  { id: "saturn",  radius: 8.5, orbitRadius: 155, orbitSpeed: 0.32,  rotSpeed: 1.3,  texture: "../img/saturn_hd.jpg", hasRing: true },
-  { id: "uranus",  radius: 6.2, orbitRadius: 190, orbitSpeed: 0.22,  rotSpeed: -1.0, texture: "../img/uranus_hd.jpg" },
-  { id: "neptune", radius: 6.0, orbitRadius: 222, orbitSpeed: 0.18,  rotSpeed: 1.05, texture: "../img/neptune_hd.jpg" }
+  { id: "sun",     radius: 20,  orbitRadius: 0,   orbitSpeed: 0,     rotSpeed: 0.15, texture: "./img/sun_hd.jpg", isSun: true },
+  { id: "mercury", radius: 2.5, orbitRadius: 36,  orbitSpeed: 1.6,   rotSpeed: 0.25, texture: "./img/mercury_hd.jpg" },
+  { id: "venus",   radius: 4.2, orbitRadius: 50,  orbitSpeed: 1.2,   rotSpeed: -0.15, texture: "./img/venus_hd.jpg" },
+  { id: "earth",   radius: 4.6, orbitRadius: 68,  orbitSpeed: 1.0,   rotSpeed: 0.8,  texture: "./img/earth_hd.jpg" },
+  { id: "mars",    radius: 3.4, orbitRadius: 86,  orbitSpeed: 0.8,   rotSpeed: 0.75, texture: "./img/mars_hd.jpg" },
+  { id: "jupiter", radius: 10,  orbitRadius: 118, orbitSpeed: 0.45,  rotSpeed: 1.5,  texture: "./img/jupiter_hd.jpg" },
+  { id: "saturn",  radius: 8.5, orbitRadius: 155, orbitSpeed: 0.32,  rotSpeed: 1.3,  texture: "./img/saturn_hd.jpg", hasRing: true },
+  { id: "uranus",  radius: 6.2, orbitRadius: 190, orbitSpeed: 0.22,  rotSpeed: -1.0, texture: "./img/uranus_hd.jpg" },
+  { id: "neptune", radius: 6.0, orbitRadius: 222, orbitSpeed: 0.18,  rotSpeed: 1.05, texture: "./img/neptune_hd.jpg" }
 ];
 
 const planetEntities = []; // Lưu thông tin để cập nhật trong vòng lặp
